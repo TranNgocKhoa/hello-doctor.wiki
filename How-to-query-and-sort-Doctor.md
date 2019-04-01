@@ -1,0 +1,1 @@
+![Search Doctor Diagram](https://github.com/TranNgocKhoa/hello-doctor/raw/master/images/Doctor_Search_Diagram.jpg)
